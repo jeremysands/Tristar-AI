@@ -1,0 +1,4 @@
+*.pdf
+*.pyc
+anomaly_dataset/
+launch.json
